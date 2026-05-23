@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+/* 
+  ========================================
+  PREMIUM AVIATION DESIGN TOKENS
+  ========================================
+*/
+@theme {
+  --font-sans: "Outfit", sans-serif;
+
+  /* Cinematic dark palette */
+  --color-background:    #030508;
+  --color-foreground:    #f2f4f8;
+
+  /* Signature teal / aviation accent */
+  --color-primary-50:    #f0fdfa;
+  --color-primary-100:   #ccfbf1;
+  --color-primary-400:   #2dd4bf;
+  --color-primary-500:   #14b8a6;
+  --color-primary-600:   #0d9488;
+  --color-primary-900:   #134e4a;
+
+  /* UI surfaces */
+  --color-surface:       #0a0d14;
+  --color-surface-hover: #121826;
+  --color-border:        #1e2433;
+}
+
+/* 
+  ========================================
+  BASE RESET & TYPOGRAPHY
+  ========================================
+*/
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing:  antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color:            var(--color-foreground);
+    font-family:      var(--font-sans);
+    overflow-x:       hidden;
+    line-height:      1.6;
+  }
+
+  /* Prevent layout shift from scrollbar */
+  html { scrollbar-gutter: stable; }
+
+  ::selection {
+    background-color: rgba(20, 184, 166, 0.25);
+    color: var(--color-foreground);
+  }
+
+  img, video {
+    max-width: 100%;
+    display: block;
+  }
+
+  button { cursor: pointer; }
+}
+
+/* 
+  ========================================
+  PREMIUM SCROLLBAR
+  ========================================
+*/
+::-webkit-scrollbar       { width: 6px; }
+::-webkit-scrollbar-track { background: var(--color-background); }
+::-webkit-scrollbar-thumb {
+  background:    var(--color-border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--color-primary-600); }
+
+/* 
+  ========================================
+  REUSABLE ANIMATION HELPERS
+  ========================================
+*/
+@layer utilities {
+  .text-balance   { text-wrap: balance; }
+  .text-gradient  {
+    background: linear-gradient(135deg, var(--color-primary-400), var(--color-primary-600));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
