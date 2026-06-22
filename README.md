@@ -1,4 +1,3 @@
-````markdown
 # ✈️ Aerostratos Aviation Academy Website
 
 <p align="center">
@@ -34,7 +33,7 @@ The project focuses on delivering a professional web experience with responsive 
 # 🚀 Features
 
 - 🏠 Modern Landing Page
-- 👨‍✈️ Pilot Training Programs
+- 👨✈️ Pilot Training Programs
 - ✈️ Aircraft Fleet Showcase
 - ℹ️ About Academy Section
 - 📞 Contact Page
@@ -161,7 +160,7 @@ npm run build
 
 ---
 
-# 👨‍💻 Author
+# 👨💻 Author
 
 ### **Aditya Kumar**
 ---
@@ -169,4 +168,3 @@ npm run build
 <p align="center">
 ⭐ If you like this project, consider giving it a Star on GitHub!
 </p>
-````
